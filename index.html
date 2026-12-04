@@ -1,0 +1,366 @@
+DOCTYPE html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BHAVISHYA HOST PRO</title>
+
+<style>
+* {box-sizing:border-box}
+
+body {
+ margin:0;
+ background:#080808;
+ color:white;
+ font-family:Arial;
+}
+
+header {
+ background:#171717;
+ padding:22px;
+ text-align:center;
+ color:red;
+ font-size:25px;
+ font-weight:bold;
+}
+
+.box {
+ background:#1c1c1c;
+ margin:16px;
+ padding:20px;
+ border-radius:15px;
+}
+
+h2 {color:#ff2222}
+
+button {
+ background:#ed1010;
+ color:white;
+ border:0;
+ padding:13px;
+ border-radius:8px;
+ margin:5px;
+ font-size:15px;
+}
+
+input,select {
+ width:100%;
+ padding:13px;
+ margin:8px 0;
+ background:#303030;
+ color:white;
+ border:1px solid #555;
+ border-radius:7px;
+}
+
+.status {
+ color:#00ff70;
+ font-weight:bold;
+}
+
+.console {
+ background:#050505;
+ padding:15px;
+ min-height:100px;
+ color:#00ff70;
+ overflow-wrap:anywhere;
+}
+
+button:active {background:#990000}
+</style>
+</head>
+
+<body>
+
+<header>🔥 BHAVISHYA HOST PRO</header>
+
+<div class="box">
+<h2>CREATE MINECRAFT SERVER</h2>
+
+<input id="serverName"
+placeholder="Enter Server Name">
+
+<select id="edition">
+<option>Java Edition</option>
+<option>Bedrock Edition</option>
+</select>
+
+<select id="version">
+<option>1.21.11</option>
+<option>1.20.6</option>
+<option>1.20.4</option>
+<option>1.19.4</option>
+<option>1.18.2</option>
+</select>
+  
+<select id="ram">
+<option>1 GB RAM</option>
+<option>2 GB RAM</option>
+<option>4 GB RAM</option>
+<option>6 GB RAM</option>
+<option>8 GB RAM</option>
+<option>12 GB RAM</option>
+<option>16 GB RAM</option>
+<option>24 GB RAM</option>
+<option>30 GB RAM</option>
+</select>
+</>
+
+<button onclick="createServer()">
+CREATE SERVER
+</button>
+
+<p id="created"></p>
+</div>
+
+<div class="box">
+<h2>SERVER CONTROL</h2>
+
+<p id="status" class="status">Offline</p>
+
+<button onclick="startServer()">START</button>
+<button onclick="stopServer()">STOP</button>
+</div>
+
+<div class="box">
+<h2>SERVER INFORMATION</h2>
+<"IP: play.bhavishyahost.com";
+< "PORT: 25565 (Demo)";
+</div>
+
+<div class="box">
+<h2>PLUGIN MANAGER</h2>
+
+<input id="pluginName"
+placeholder="Enter Plugin Name">
+
+<button onclick="addPlugin()">ADD PLUGIN</button>
+
+<div id="plugins"></div>
+</div>
+
+<div class="box">
+<h2>SERVER CONSOLE</h2>
+
+<div class="console" id="console">
+BHAVISHYA HOST Console Ready...
+</div>
+
+<input id="command"
+placeholder="Enter demo command">
+
+<button onclick="sendCommand()">SEND</button>
+</div>
+
+<div class="box">
+<h2>FILE MANAGER</h2>
+
+<input type="file" id="fileInput">
+
+<button onclick="uploadFile()">UPLOAD FILE</button>
+
+<p id="fileStatus"></p>
+</div>
+
+<script>
+
+let online = false;
+
+function log(message) {
+ let c = document.getElementById("console");
+ c.innerHTML += "<br>> " + message;
+ c.scrollTop = c.scrollHeight;
+}
+
+function createServer() {
+
+ let name = document.getElementById("serverName").value;
+
+ if(!name.trim()) {
+ alert("Enter Server Name!");
+ return;
+ }
+DOCTYPE html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BHAVISHYA HOST PRO</title>
+
+<style>
+* {box-sizing:border-box}
+
+body {
+ margin:0;
+ background:#080808;
+ color:white;
+ font-family:Arial;
+}
+
+header {
+ background:#171717;
+ padding:22px;
+ text-align:center;
+ color:red;
+ font-size:25px;
+ font-weight:bold;
+}
+
+.box {
+ background:#1c1c1c;
+ margin:16px;
+ padding:20px;
+ border-radius:15px;
+}
+
+h2 {color:#ff2222}
+
+button {
+ background:#ed1010;
+ color:white;
+ border:0;
+ padding:13px;
+ border-radius:8px;
+ margin:5px;
+ font-size:15px;
+}
+
+input,select {
+ width:100%;
+ padding:13px;
+ margin:8px 0;
+ background:#303030;
+ color:white;
+ border:1px solid #555;
+ border-radius:7px;
+}
+
+.status {
+ color:#00ff70;
+ font-weight:bold;
+}
+
+.console {
+ background:#050505;
+ padding:15px;
+ min-height:100px;
+ color:#00ff70;
+ overflow-wrap:anywhere;
+}
+
+button:active {background:#990000}
+</style>
+</head>
+
+<body>
+
+<header>🔥 BHAVISHYA HOST PRO</header>
+
+<div class="box">
+<h2>CREATE MINECRAFT SERVER</h2>
+
+<input id="serverName"
+placeholder="Enter Server Name">
+
+<select id="edition">
+<option>Java Edition</option>
+<option>Bedrock Edition</option>
+</select>
+
+<select id="version">
+<option>1.21.11</option>
+<option>1.20.6</option>
+<option>1.20.4</option>
+<option>1.19.4</option>
+<option>1.18.2</option>
+</select>
+  
+<select id="ram">
+<option>1 GB RAM</option>
+<option>2 GB RAM</option>
+<option>4 GB RAM</option>
+<option>6 GB RAM</option>
+<option>8 GB RAM</option>
+<option>12 GB RAM</option>
+<option>16 GB RAM</option>
+<option>24 GB RAM</option>
+<option>30 GB RAM</option>
+</select>
+</>
+
+<button onclick="createServer()">
+CREATE SERVER
+</button>
+
+<p id="created"></p>
+</div>
+
+<div class="box">
+<h2>SERVER CONTROL</h2>
+
+<p id="status" class="status">Offline</p>
+
+<button onclick="startServer()">START</button>
+<button onclick="stopServer()">STOP</button>
+</div>
+
+<div class="box">
+<h2>SERVER INFORMATION</h2>
+<"IP: play.bhavishyahost.com";
+< "PORT: 25565 (Demo)";
+</div>
+
+<div class="box">
+<h2>PLUGIN MANAGER</h2>
+
+<input id="pluginName"
+placeholder="Enter Plugin Name">
+
+<button onclick="addPlugin()">ADD PLUGIN</button>
+
+<div id="plugins"></div>
+</div>
+
+<div class="box">
+<h2>SERVER CONSOLE</h2>
+
+<div class="console" id="console">
+BHAVISHYA HOST Console Ready...
+</div>
+
+<input id="command"
+placeholder="Enter demo command">
+
+<button onclick="sendCommand()">SEND</button>
+</div>
+
+<div class="box">
+<h2>FILE MANAGER</h2>
+
+<input type="file" id="fileInput">
+
+<button onclick="uploadFile()">UPLOAD FILE</button>
+
+<p id="fileStatus"></p>
+</div>
+
+<script>
+
+let online = false;
+
+function log(message) {
+ let c = document.getElementById("console");
+ c.innerHTML += "<br>> " + message;
+ c.scrollTop = c.scrollHeight;
+}
+
+function createServer() {
+
+ let name = document.getElementById("serverName").value;
+
+ if(!name.trim()) {
+ alert("Enter Server Name!");
+ return;
+ }
+
+
